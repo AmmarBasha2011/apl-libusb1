@@ -1,0 +1,18 @@
+{
+  "name": "libusb1",
+  "version": "1.0.0",
+  "title": "مكتبة libusb1 للغة APL",
+  "description": "وصول USB منخفض المستوى. كلمات عربية للغة APL تلف حزمة usb1.",
+  "entry": "libusb1_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libusb1"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libusb1"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libusb1"
+}
